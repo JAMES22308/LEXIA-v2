@@ -41,12 +41,6 @@ function Signup() {
     return (
         <div className="auth-form">
 
-            <div className="auth-heading">
-
-                
-
-              
-            </div>
 
             <form onSubmit={handleSignup}>
 

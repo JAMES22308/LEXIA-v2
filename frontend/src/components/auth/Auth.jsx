@@ -89,9 +89,13 @@ function Auth() {
     return (
         <div className="auth-page">
 
+            <div className="auth-glow" aria-hidden="true"></div>
+
             <div className="auth-card">
 
                 <div className="auth-brand">
+
+                    <div className="auth-logo-mark">L</div>
 
                     <div className="auth-logo">
                         LEXIA
@@ -101,6 +105,17 @@ function Auth() {
                         Your intelligent AI assistant
                     </p>
 
+                </div>
+
+                <div className="auth-heading">
+                    <h2>
+                        {showSignup ? "Create your account" : "Welcome back"}
+                    </h2>
+                    <p>
+                        {showSignup
+                            ? "Sign up to start chatting with LEXIA."
+                            : "Sign in to continue to LEXIA."}
+                    </p>
                 </div>
 
                 {showSignup ? (
